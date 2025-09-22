@@ -1,0 +1,6 @@
+.country{box-shadow: 2px 5px 10px rgb(229, 6, 80);
+border-radius: 12px;
+padding: 20px;}
+
+.btn-visited{background-color: green;}
+.btn-not-visited{background-color: red;}
